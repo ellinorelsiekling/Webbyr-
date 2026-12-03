@@ -19,9 +19,9 @@ body {
   display: flex;
   background-color: #527653;
   color: #F7F5EC;
-  padding: 10px;
   justify-content: space-between;
   align-items: center;
+  padding: 12px 30px;
 }
 .main-nav ul {
   display: flex;
@@ -31,10 +31,20 @@ body {
   margin: 0;
 }
 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .main-nav a {
   text-decoration: none;
   color: #F7F5EC;
   font-size: 1.2rem;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
 }
 
 /* =====================
