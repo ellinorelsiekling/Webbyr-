@@ -15,7 +15,13 @@ body {
 /* =====================
    SIDHUVUD
    ===================== */
-
+.main-nav ul {
+  display: flex;
+  list-style-type: none;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
 
 /* =====================
    HEADER
