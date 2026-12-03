@@ -61,6 +61,60 @@ body {
    VÅRA FAVORITER
    ===================== */
 
+/* Hela sektionen */
+#favoriter {
+  background-color: #F7F5EC;
+  color: #527653;
+  text-align: center;
+  padding: 60px 30px;
+}
+
+/* Huvudrubrik */
+#favoriter h2 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+/* Favoriterna placeras horisontellt bredvid varandra */
+.favoriter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+/* Bredd på varje favorit */
+.favorit {
+  width: 280px;
+  max-width: 100%;
+}
+
+/* Runda bilder */
+.favorit img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Rubriker för favoriterna */
+.favorit h3 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.4rem;
+}
+
+/* Beskrivningar för favoriterna*/
+.favorit p {
+  font-family: 'Roboto', sans-serif;
+  color: #621f18;
+}
+
+/* Priser */
+.favorit p:last-child {
+  color: #527653;
+  font-weight: bold;
+}
 
 /* =====================
    MENY
