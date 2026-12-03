@@ -5,16 +5,163 @@
     <title>Café EKO</title>
 </head>
 <body>
+<!-- Sidhuvud med logotyp och navigation - Tindra -->
     <header>
-        <nav>
-
+        <!-- Caféets logotyp och namn -->
+        <div class="logotyp">
+            <img src="assets/images/logotyp.png" alt="">
+            <h1>Café Eko</h1>
+        </div>
+        <!-- Huvudnavigation med länkar till sidans sektioner -->
+        <!-- Huvudnavigation med aria-label för att underlätta för användare med skärmläsare -->
+        <nav aria-label="Huvudnavigation">
+            <ul>
+                <li><a href="#om-oss">Om oss</a></li>
+                <li><a href="#meny">Meny</a></li>
+                <li><a href="#kontakt">Hitta till oss</a></li>
+            </ul>
         </nav>
     </header>
-    <main>
 
+    <main>
+        <!-- Välkomstsektion med huvudbild - Tindra -->
+        <section>
+            <h2>Välkommen till Café Eko!</h2>
+            <p>Här kan du hitta allt om världens hållbaraste kaffe.</p>
+            <!-- TODO: Lägg in huvudbild och skriv alt-texten -->
+            <img src="assets/images/cafe.jpg" alt="Beskrivning av bilden">
+        </section>
+
+        <!-- Presentation av Café Eko - Tindra -->
+        <section id="om-oss">
+            <h2>Om oss</h2>
+            <p>Cafe Eko grundades 2022 med en vision om att vem som helst på ett lätt och smidigt sätt ska kunna köpa och njuta av ekologiska rätter till ett rimligt pris.</p>
+            <p>Vi på eko värderar våra kunder och dess möjlighet till rimligt prissatta ekologiska maträtter!</p>
+            <!-- TODO: Lägg in bild till Om oss-sektionen -->
+            <img src="assets/images/om-oss.jpg" alt="beskrivning av bilden">
+        </section>
+    
+    <!-- Presentation av våra favoriter -->
+<section id="favoriter">
+
+    <h2>Våra favoriter</h2>
+    <div class="favoriter">
+
+    <!-- Frukostfavoriten -->
+    <article class="favorit">
+
+         <img src="assets/images/frukost.jpg" alt="Amerikanska pannkakor med cappuccino">
+
+         <h3>Frukostfavoriten</h3>
+         <p>Pancake Deluxe + Cappuccino</p>
+         <p>134 kr</p>
+    </article>
+
+    <!-- Lunchfavoriten -->
+    <article class="favorit">
+
+        <img src="assets/images/lunch.jpg" alt="Dagens soppa med färskpressad juice">
+
+        <h3>Lunchfavoriten</h3>
+        <p>Dagens soppa + Färskpressad juice</p>
+        <p>105 kr</p>
+    </article>
+
+    <!-- Fikafavoriten -->
+    <article class="favorit">
+
+        <img src="assets/images/fika.jpg" alt="Kanelbulle med en kopp bryggkaffe">
+
+        <h3>Fikafavoriten</h3>
+        <p>Kanelbulle + bryggkaffe</p>
+        <p>67 kr</p>
+    </article>
+</div>
+</section>
+
+<h2>Meny</h2>
+        <!-- Varje del av menyn har sin egen sektion och lista. -->
+        <!-- Priserna har en egen klass så att de kan stylas separat -->
+
+        <section class="kategori">
+            <h3>Frukost</h3>
+            <ul>
+                <li>Eko Croissant  <span class="pris">44 kr</span></li>
+                <li>Macka Eko <small>smörgås macka med ost eller skinka</small> <span class="pris">52 kr</span></li>
+                <li>Eko frukost <small>kokt ägg, ostfralla och kaffe/te</small> <span class="pris">70 kr</span></li>
+                <li>Yoghurtpaket <small>grekisk yoghurt, hembakad granola, honung, färska säsongsbär och valfri juice</small> <span class="pris">77 kr</span></li>
+                <li>Pancake deluxe <small>tre amerikanska pannkakor med färska säsongsbär eller chokladsås, serveras med grädde och valfri juice</small> <span class="pris">89 kr</span></li>
+            </ul>
+        </section>
+
+        <section class="kategori">
+            <h3>Lunch</h3>
+            <ul>
+                <li>Dagens soppa <small>serveras med vitlöksbröd</small> <span class="pris">75 kr</span></li>
+                <li>Grillad smörgås <small>kyckling/vegetarisk</small> <span class="pris">87 kr</span></li>
+                <li>Säsongssallad med närodlade råvaror <small>serveras med sås och bröd</small> <span class="pris">95 kr</span></li>
+            </ul>
+        </section>
+
+        <section class="kategori">
+            <h3>Fika</h3>
+            <ul>
+                <li>Dagens Eko kaka <span class="pris">38 kr</span></li>
+                <li>Chokladboll Eko <span class="pris">30 kr</span></li>
+                <li>Kanelbulle <span class="pris">35 kr</span></li>
+                <li>Eko kladdkaka <span class="pris">42 kr</span></li>
+            </ul>
+        </section>
+
+        <section class="kategori">
+            <h3>Kaffe och dryck</h3>
+            <ul>
+                <li>Espresso <span class="pris">25 kr</span></li>
+                <li>Bryggkaffe <span class="pris">32 kr</span></li>
+                <li>Kaffe Colombiana <span class="pris">40 kr</span></li>
+                <li>Latte <span class="pris">45 kr</span></li>
+                <li>Cappuccino <span class="pris">45 kr</span></li>
+                <li>Färskpressad juice <span class="pris">30 kr</span></li>
+            </ul>
+        </section>
+
+        <section class="kategori">
+            <h3>Extra tillval</h3>
+            <ul>
+                <li>Ägg <span class="pris">15 kr</span></li>
+                <li>Avokado <span class="pris">15 kr</span></li>
+                <li>Frukt <span class="pris">20 kr</span></li>
+            </ul>
+        </section>
     </main>
     <footer>
-        
+    <h2>Hitta till oss</h2>
+    <div class="footer-content">
+<!--Vänster kolumn: Karta och länk knapp-->
+    <div class="footer-map">
+    <img src="BILD PÅ KARTA SKRIV SEN" alt="Karta som visar vägen till oss">
+    <a href="#">Visa i Google Maps</a>
+    </div>
+
+<!--Höher kolumn: kontakt och öppettider-->
+<div class="footer-info">
+    <section class="contact">
+        <h3>Kontakt</h3>
+        <p>Vid frågor om allergier, kontakta oss gärna!</p>
+        <p>Adress: Ekogatan 7, Stockholm</p>
+        <p>Telefon: 00 123 45 67</p>
+        <p>E:post: Cafe@eko.se</p>
+        <p>Instagram: cafeeko</p>
+    </section>
+
+    <section class="hours">
+        <h3>Öppettider</h3>
+        <p>Mån-Fre: 07:00-19:30</p>
+        <p>Lördag: 09:00-15:00</p>
+        <p>Söndag: Stängt</p>
+    </section>
+</div>
+</div>
     </footer>
 </body>
 </html>
