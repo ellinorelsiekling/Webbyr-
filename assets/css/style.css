@@ -6,18 +6,20 @@
 * {
   box-sizing: border-box;
 }
+/* Webbplatsens grundläggande typsnitt, färger och standardmarginal */
 body {
   margin: 0;
   font-family: 'Roboto', sans-serif;
   background-color: #F7F5EC;
   color: #527653
 }
+/* Gemensamt typsnitt för webbplatsens rubriker */
 h1, h2, h3 {
   font-family: 'Nunito', sans-serif;
 }
 /* Förhindrar att sidhuvudet täcker rubrikerna vid navigering */
 html {
-  scroll-padding-top: 80px; 
+  scroll-padding-top: 60px; 
   scroll-behavior: smooth;
 }
 
@@ -113,8 +115,37 @@ html {
 /* =====================
    OM OSS
    ===================== */
-
-
+/* Placerar text och bild bredvid varandra med mellanrum och centrerar dem vertikalt */
+   .about {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 30px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+/* Textens bredd och radavstånd */
+.about-text {
+  width: 50%;
+  line-height: 1.5;
+}
+/* Rubrikens storlek och centrering */
+.about-text h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 0;
+}
+/* Brödtextens storlek och färg */
+.about-text p {
+  font-size: 1.1rem;
+  color: #621f18;
+}
+/* Bildens storlek och rundade hörn */
+.about-image {
+  width: 45%;
+  height: auto;
+  border-radius: 8px;
+}
 /* =====================
    VÅRA FAVORITER
    ===================== */
@@ -125,9 +156,10 @@ html {
   color: #527653;
   text-align: center;
   padding: 60px 30px;
+  border-top: 1px solid #295e41;
 }
 
-/* Huvudrubrik */
+/* Huvudrubrik och linje som avgärnsar sektionen*/
 #favoriter h2 {
   font-family: 'Nunito', sans-serif;
   font-size: 2rem;
