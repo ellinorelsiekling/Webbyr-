@@ -19,6 +19,7 @@ h1, h2, h3 {
 /* =====================
    SIDHUVUD
    ===================== */
+/* Sidhuvudets färger, placering och mellanrum */
 .site-header {
   display: flex;
   background-color: #527653;
@@ -27,21 +28,23 @@ h1, h2, h3 {
   align-items: center;
   padding: 12px 30px;
 }
-
+/* Placera logotypen och caféets namn bredvid varandra med mellanrum */
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 20px;
 }
+/* Bestämmer logotypens storlek utan att påverka proportioner */
 .logo img {
   width: 40px;
   height: auto;
 }
+/* Caféets namn och borttagning av standardmarginaler */
 .logo h1 {
   font-size: 1.5rem;
   margin: 0;
 }
-/* Huvudnavigation */
+/* Placerar navigationslänkarna horisontellt och tar bort listpunkterna */
 .main-nav ul {
   display: flex;
   list-style-type: none;
@@ -49,13 +52,13 @@ h1, h2, h3 {
   padding: 0;
   margin: 0;
 }
-
+/* Navigationslänkarnas färg och textstorlek */
 .main-nav a {
   text-decoration: none;
   color: #F7F5EC;
   font-size: 1rem;
 }
-
+/* Understrykning av navigationslänkar vid hovring */
 .main-nav a:hover {
   text-decoration: underline;
 }
@@ -63,13 +66,14 @@ h1, h2, h3 {
 /* =====================
    INTRODUKTION
    ===================== */
-/* Introduktionssektionens storlek och placering av texten */
+/* Bestämmer sektionens minsta höjd och centrerar texten på höjden */
 .intro {
   position: relative;
   min-height: 450px;
   display: flex;
   align-items: center;
 }
+/* Bilden täcker hela sektionen och mörkas ner för bättre läsbarhet av texten */
 .intro-image {
   position: absolute;
   top: 0;
@@ -79,19 +83,19 @@ h1, h2, h3 {
   object-fit: cover;
   filter: brightness(60%);
 }
-/* Texten placeras framför bilden */
+/* Texten placeras framför bilden och skapar avstånd till kanterna */
 .intro-text {
   position: relative;
   color: #F7F5EC;
   padding: 40px;
   z-index: 1;
 }
-/* Välkomstrubrik storlek */
+/* Välkomstrubrik storlek och standardmarginaler */
 .intro h2 {
   font-size: 3rem;
   margin: 0;
 }
-/* Introduktionstext storlek och mellanrum*/
+/* Introduktionstext storlek och radavstånd */
 .intro p {
   font-size: 1.2rem;
   line-height: 1.5;
