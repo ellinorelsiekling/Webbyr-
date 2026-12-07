@@ -276,7 +276,7 @@ footer h2 {
 /*två kolumner i sidfoten med flexbox för karta och kontaktinfo*/
 .footer-content {
   display: flex;
-  gap: 40px;
+  gap: 48px;
   max-width: 960px;
   margin: 0 auto;
   align-items: flex-start;
@@ -314,7 +314,13 @@ footer h2 {
 }
 /*avstånd mellan kontakt och öppettider*/
 .contact {
-  margin-bottom: 24px;
+  margin-bottom: 32px;
+}
+
+/*extra luft under alle4rgi texten i kontaktuppgifterna*/
+.contact em {
+  display: inline-block;
+  margin-bottom: 10px;
 }
 /*underrubriker i kontakt och öppettider, med linje under*/
 .footer-info h3 {
@@ -327,7 +333,7 @@ footer h2 {
 }
 /*radavstånd för stycken i höger kolumnen*/
 .footer-info p {
-  margin: 4px 0;
+  margin: 8px 0;
 }
 /*mobilanpassning för sidfoten*/
 @media (max-width: 750px) {
