@@ -15,11 +15,17 @@ body {
 h1, h2, h3 {
   font-family: 'Nunito', sans-serif;
 }
+/* Förhindrar att sidhuvudet täcker rubrikerna vid navigering */
+html {
+  scroll-padding-top: 80px; 
+  scroll-behavior: smooth;
+}
 
 /* =====================
    SIDHUVUD
    ===================== */
 /* Sidhuvudets färger, placering och mellanrum */
+/* Sidhuvudet ligger kvar högst upp vid scrollning */
 .site-header {
   display: flex;
   background-color: #527653;
@@ -27,6 +33,9 @@ h1, h2, h3 {
   justify-content: space-between;
   align-items: center;
   padding: 12px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 /* Placera logotypen och caféets namn bredvid varandra med mellanrum */
 .logo {
