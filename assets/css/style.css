@@ -300,7 +300,7 @@ html {
     padding: 24px;
   }
 
-  /* Gör Extra tillvall lika stor som de andra att de ska gå att läsa på mindre skärmar*/
+  /* Gör extra tillvall lika stor som de andra att de ska gå att läsa på mindre skärmar */
   .meny .kategori:last-child {
     width: 100%;
   }
