@@ -3,6 +3,8 @@
 /* =====================
    GRUNDLÄGGANDE STILSÄTTNING
    ===================== */
+
+/*Anpassar boxmodellen för alla element*/
 * {
   box-sizing: border-box;
 }
@@ -39,7 +41,7 @@ html {
   top: 0;
   z-index: 10;
 }
-/* Placera logotypen och caféets namn bredvid varandra med mellanrum */
+/* Placerar logotypen och caféets namn bredvid varandra med mellanrum */
 .logo {
   display: flex;
   align-items: center;
@@ -159,16 +161,17 @@ html {
    VÅRA FAVORITER
    ===================== */
 
-/* Hela sektionen */
+/* Hela sektionen med våra favoriter. */
 #favoriter {
   background-color: #F7F5EC;
   color: #527653;
   text-align: center;
   padding: 40px 30px;
   border-top: 1px solid #295e41;
+  border-bottom: 1px solid #295e41;
 }
 
-/* Huvudrubrik storlek och marginaler */
+/* Storlek och avstånd för sektionsrubriken */
 #favoriter h2 {
   font-family: 'Nunito', sans-serif;
   font-size: 2rem;
@@ -215,6 +218,8 @@ html {
   color: #527653;
   font-weight: bold;
 }
+
+
 
 /* =====================
    MENY
