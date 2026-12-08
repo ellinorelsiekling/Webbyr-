@@ -65,15 +65,17 @@ html {
   padding: 0;
   margin: 0;
 }
-/* Navigationslänkarnas färg och textstorlek */
+/* Navigationslänkarnas färg, textstorlek och avstånd till understrykning */
 .main-nav a {
   text-decoration: none;
   color: #F7F5EC;
   font-size: 1rem;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
 }
-/* Understrykning av navigationslänkar vid hovring */
-.main-nav a:hover {
-  text-decoration: underline;
+/* Visar en linje under navigationslänken vid hovring och fokus */
+.main-nav a:hover, .main-nav a:focus {
+  border-bottom: 2px solid #F7F5EC;
 }
 
 /* =====================
